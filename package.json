@@ -4,8 +4,8 @@
   "main": "app.js",
   "scripts": {
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand --forceExit",
-    "start": "node --import dotenv/config server.js",
-    "dev": "nodemon --import dotenv/config server.js",
+    "start": "node init && node --import dotenv/config server.js",
+    "dev": "node init && nodemon --import dotenv/config server.js",
     "seed": "node src/scripts/seedDatabase.js",
     "db:seed": "node mongo/seeds/index.js",
     "db:seed:minimal": "node mongo/seeds/index.js --minimal",
@@ -57,6 +57,7 @@
     "redis": "^4.7.1",
     "safe-stable-stringify": "^2.5.0",
     "socket.io": "^4.8.1",
+    "web-push": "^3.6.7",
     "winston": "^3.18.3",
     "winston-daily-rotate-file": "^5.0.0",
     "xss-clean": "^0.1.4"
